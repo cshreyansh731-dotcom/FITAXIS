@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitPro — Find Your Perfect Trainer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">FIT<span>PRO</span></a>
+  <div class="nav-center">
+    <a href="#how">How It Works</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#for-trainers">For Trainers</a>
+    <a href="#reviews">Reviews</a>
+  </div>
+  <div class="nav-right">
+    <div class="user-pill" id="userPill" onclick="openUserMenu()">
+      <div class="user-avatar" id="userAvatar">?</div>
+      <span class="user-name" id="userName">My Account</span>
+    </div>
+    <button class="signout-btn" id="signoutBtn" onclick="handleSignout()">Sign Out</button>
+    <button class="nav-signin" id="navSignin" onclick="openAuth('login')">Sign In</button>
+    <button class="nav-cta" id="navSignup" onclick="openAuth('signup')">Get Started →</button>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-glow"></div>
+  <h1>I FIND YOUR<br><em>PERFECT</em><br><span class="outline">TRAINER</span></h1>
+  <p class="hero-sub">Stop scrolling through random gym profiles. FitPro matches you with <strong>certified, vetted trainers</strong> based on your goals, budget, and vibe.</p>
+  <div class="hero-btns">
+    <button class="btn-xl" onclick="openApply(null)">Find My Trainer →</button>
+    <button class="btn-xl-ghost" onclick="openAuth('signup')">Join as Trainer</button>
+  </div>
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <div class="marquee-item">STRENGTH TRAINING <span>✦</span></div>
+    <div class="marquee-item">WEIGHT LOSS <span>✦</span></div>
+    <div class="marquee-item">MUSCLE GAIN <span>✦</span></div>
+    <div class="marquee-item">HIIT & CARDIO <span>✦</span></div>
+    <div class="marquee-item">YOGA & FLEXIBILITY <span>✦</span></div>
+    <div class="marquee-item">SPORTS PERFORMANCE <span>✦</span></div>
+    <div class="marquee-item">NUTRITION COACHING <span>✦</span></div>
+    <div class="marquee-item">REHABILITATION <span>✦</span></div>
+    <div class="marquee-item">STRENGTH TRAINING <span>✦</span></div>
+    <div class="marquee-item">WEIGHT LOSS <span>✦</span></div>
+    <div class="marquee-item">MUSCLE GAIN <span>✦</span></div>
+    <div class="marquee-item">HIIT & CARDIO <span>✦</span></div>
+    <div class="marquee-item">YOGA & FLEXIBILITY <span>✦</span></div>
+    <div class="marquee-item">SPORTS PERFORMANCE <span>✦</span></div>
+    <div class="marquee-item">NUTRITION COACHING <span>✦</span></div>
+    <div class="marquee-item">REHABILITATION <span>✦</span></div>
+  </div>
+</div>
+
+<!-- STATS BAND -->
+<div class="stats-band">
+  <div class="stat-block">
+    <div class="sb-num">2.4<span>K+</span></div>
+    <div class="sb-label">Verified Trainers</div>
+  </div>
+  <div class="stat-block">
+    <div class="sb-num">18<span>K+</span></div>
+    <div class="sb-label">Active Clients</div>
+  </div>
+  <div class="stat-block">
+    <div class="sb-num">94<span>%</span></div>
+    <div class="sb-label">Match Success Rate</div>
+  </div>
+  <div class="stat-block">
+    <div class="sb-num">4.9<span>★</span></div>
+    <div class="sb-label">Average Rating</div>
+  </div>
+</div>
+
+<!-- PAIN SECTION -->
+<div class="pain-section">
+  <div class="s-tag">The Problem</div>
+  <div class="s-title">FINDING A GOOD<br>TRAINER IS HARD.</div>
+  <div class="pain-grid">
+    <div class="pain-item">
+      <div class="pain-icon">😤</div>
+      <h3>Random Instagram DMs</h3>
+      <p>You scroll endlessly, DM strangers, get ghosted or scammed. No structure, no accountability, no results.</p>
+    </div>
+    <div class="pain-item">
+      <div class="pain-icon">💸</div>
+      <h3>Overpriced & Unqualified</h3>
+      <p>Anyone can call themselves a trainer. You end up paying premium rates for someone with zero certification or plan.</p>
+    </div>
+    <div class="pain-item">
+      <div class="pain-icon">🎯</div>
+      <h3>Wrong Fit, Zero Progress</h3>
+      <p>A mismatch in style, schedule, or goals kills your motivation before you even see results.</p>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="hiw-section" id="how">
+  <div class="s-tag">How It Works</div>
+  <div class="s-title">THREE STEPS<br>TO YOUR GOAL</div>
+
+  <div class="hiw-steps">
+    <!-- Step 1 -->
+    <div class="hiw-row">
+      <div class="hiw-content">
+        <div class="hiw-num">01</div>
+        <h3>Tell us what you want</h3>
+        <p>Share your fitness goals, experience level, preferred training style, location, and budget. It takes 2 minutes — no account required to browse.</p>
+        <div class="hiw-tag-row">
+          <span class="hiw-tag">Goal Setting</span>
+          <span class="hiw-tag">Budget Filter</span>
+          <span class="hiw-tag">Location</span>
+        </div>
+      </div>
+      <div class="hiw-visual">
+        <div class="desktop-mock">
+          <div class="dm-bar">
+            <div class="dm-dot" style="background:#ff5f57;"></div>
+            <div class="dm-dot" style="background:#febc2e;"></div>
+            <div class="dm-dot" style="background:#28c840;"></div>
+          </div>
+          <div class="dm-content">
+            <div style="font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.5px;text-transform:uppercase;margin-bottom:12px;">Your Profile Setup</div>
+            <div style="background:var(--black);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px;">
+              <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">GOAL</div>
+              <div style="background:rgba(232,255,77,.08);border:1px solid rgba(232,255,77,.2);color:var(--accent);padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600;display:inline-block;">💪 Muscle Gain</div>
+            </div>
+            <div style="background:var(--black);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px;">
+              <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">BUDGET / MONTH</div>
+              <div style="font-family:'Bebas Neue';font-size:28px;color:var(--white);">₹5,000 <span style="color:var(--muted);font-size:18px;">— ₹10,000</span></div>
+            </div>
+            <div style="background:var(--black);border:1px solid var(--border);border-radius:10px;padding:14px;">
+              <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">LOCATION</div>
+              <div style="font-size:14px;font-weight:600;">📍 Thane, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="hiw-row reverse">
+      <div class="hiw-visual">
+        <div class="phone-mock">
+          <div class="phone-screen">
+            <div class="phone-topbar">
+              <span>TOP MATCHES FOR YOU</span>
+              <span style="color:var(--accent);">3 NEW</span>
+            </div>
+            <div class="phone-row">
+              <div class="p-avatar" style="background:rgba(232,255,77,.1);">🏋️</div>
+              <div>
+                <div class="p-name">Arjun Mehta</div>
+                <div class="p-spec">Strength · Thane</div>
+              </div>
+              <div class="p-match">98%</div>
+            </div>
+            <div class="phone-row">
+              <div class="p-avatar" style="background:rgba(77,255,180,.1);">🤸</div>
+              <div>
+                <div class="p-name">Priya Nair</div>
+                <div class="p-spec">HIIT · Mulund</div>
+              </div>
+              <div class="p-match">94%</div>
+            </div>
+            <div class="phone-row">
+              <div class="p-avatar" style="background:rgba(255,85,51,.1);">🥊</div>
+              <div>
+                <div class="p-name">Vikram Singh</div>
+                <div class="p-spec">Combat · Andheri</div>
+              </div>
+              <div class="p-match">91%</div>
+            </div>
+            <div class="phone-row">
+              <div class="p-avatar" style="background:rgba(100,100,255,.1);">🧘</div>
+              <div>
+                <div class="p-name">Meera Shah</div>
+                <div class="p-spec">Yoga · Borivali</div>
+              </div>
+              <div class="p-match">88%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hiw-content">
+        <div class="hiw-num">02</div>
+        <h3>We match you instantly</h3>
+        <p>Our algorithm cross-references 40+ parameters — certification, specialty, availability, client success rate, and communication style — to surface the perfect trainers for you.</p>
+        <div class="hiw-tag-row">
+          <span class="hiw-tag">Smart Matching</span>
+          <span class="hiw-tag">40+ Signals</span>
+          <span class="hiw-tag">Instant Results</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="hiw-row">
+      <div class="hiw-content">
+        <div class="hiw-num">03</div>
+        <h3>Train, track, transform</h3>
+        <p>Accept a match, schedule your first session, and hit the ground running. Track every workout, message your trainer in-app, and watch your progress compound week after week.</p>
+        <div class="hiw-tag-row">
+          <span class="hiw-tag">Live Sessions</span>
+          <span class="hiw-tag">Progress Logs</span>
+          <span class="hiw-tag">In-App Chat</span>
+        </div>
+      </div>
+      <div class="hiw-visual">
+        <div class="desktop-mock">
+          <div class="dm-bar">
+            <div class="dm-dot" style="background:#ff5f57;"></div>
+            <div class="dm-dot" style="background:#febc2e;"></div>
+            <div class="dm-dot" style="background:#28c840;"></div>
+          </div>
+          <div class="dm-content">
+            <div class="dm-metric-row">
+              <div class="dm-metric">
+                <div class="dm-m-num">24<span>kg</span></div>
+                <div class="dm-m-label">Total Lost</div>
+              </div>
+              <div class="dm-metric">
+                <div class="dm-m-num">8<span>wk</span></div>
+                <div class="dm-m-label">Streak</div>
+              </div>
+            </div>
+            <div class="dm-bar-chart">
+              <div class="dm-bar-title">Weekly Progress</div>
+              <div class="bar-row">
+                <span class="bar-label">Week 1</span>
+                <div class="bar-track"><div class="bar-fill" style="width:30%"></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Week 4</span>
+                <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Week 6</span>
+                <div class="bar-track"><div class="bar-fill" style="width:74%"></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Week 8</span>
+                <div class="bar-track"><div class="bar-fill" style="width:93%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED TRAINERS -->
+<section class="trainers-section" id="trainers">
+  <div class="s-tag">Top Rated</div>
+  <div class="s-title">MEET YOUR<br>FUTURE COACH</div>
+  <p class="s-desc">Every trainer on FitPro is background-checked, certification-verified, and rated by real clients.</p>
+  <div class="trainer-scroll">
+
+    <div class="trainer-card">
+      <div class="tc-header" style="background:linear-gradient(135deg,#0f1a0f,#161616);">
+        <div class="emoji-bg">🏋️</div>
+        <div class="emoji-main">🏋️‍♂️</div>
+        <div class="tc-available">● Available</div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">Arjun Mehta</div>
+        <div class="tc-spec">Strength & Powerlifting</div>
+        <div class="tc-tags">
+          <span class="tc-tag">Hypertrophy</span><span class="tc-tag">Diet Plan</span><span class="tc-tag">Online</span><span class="tc-tag">In-Person</span>
+        </div>
+        <div class="tc-info">
+          <div class="tc-info-item"><div class="tc-info-val">6 yrs</div><div class="tc-info-label">Experience</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">128</div><div class="tc-info-label">Clients</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">₹8K</div><div class="tc-info-label">Per Month</div></div>
+        </div>
+      </div>
+      <div class="tc-footer">
+        <div class="tc-rating"><span>★★★★★</span> 4.9</div>
+        <button class="tc-apply" onclick="openApply('Arjun Mehta')">Apply →</button>
+      </div>
+    </div>
+
+    <div class="trainer-card">
+      <div class="tc-header" style="background:linear-gradient(135deg,#1a1510,#161616);">
+        <div class="emoji-bg">🤸</div>
+        <div class="emoji-main">🤸‍♀️</div>
+        <div class="tc-available">● Available</div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">Priya Nair</div>
+        <div class="tc-spec">Functional & HIIT</div>
+        <div class="tc-tags">
+          <span class="tc-tag">Weight Loss</span><span class="tc-tag">Yoga</span><span class="tc-tag">Zumba</span><span class="tc-tag">Online</span>
+        </div>
+        <div class="tc-info">
+          <div class="tc-info-item"><div class="tc-info-val">4 yrs</div><div class="tc-info-label">Experience</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">94</div><div class="tc-info-label">Clients</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">₹6K</div><div class="tc-info-label">Per Month</div></div>
+        </div>
+      </div>
+      <div class="tc-footer">
+        <div class="tc-rating"><span>★★★★★</span> 4.8</div>
+        <button class="tc-apply" onclick="openApply('Priya Nair')">Apply →</button>
+      </div>
+    </div>
+
+    <div class="trainer-card">
+      <div class="tc-header" style="background:linear-gradient(135deg,#1a0f10,#161616);">
+        <div class="emoji-bg">🥊</div>
+        <div class="emoji-main">🥊</div>
+        <div class="tc-available">● Available</div>
+      </div>
+      <div class="tc-body">
+        <div class="tc-name">Vikram Singh</div>
+        <div class="tc-spec">Combat & Conditioning</div>
+        <div class="tc-tags">
+          <span class="tc-tag">Boxing</span><span class="tc-tag">MMA</span><span class="tc-tag">Nutrition</span><span class="tc-tag">Athletes</span>
+        </div>
+        <div class="tc-info">
+          <div class="tc-info-item"><div class="tc-info-val">9 yrs</div><div class="tc-info-label">Experience</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">76</div><div class="tc-info-label">Clients</div></div>
+          <div class="tc-info-item"><div class="tc-info-val">₹12K</div><div class="tc-info-label">Per Month</div></div>
+        </div>
+      </div>
+      <div class="tc-footer">
+        <div class="tc-rating"><span>★★★★★</span> 5.0</div>
+        <button class="tc-apply" onclick="openApply('Vikram Singh')">Apply →</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES STRIP -->
+<div class="feat-strip">
+  <div class="feat-inner">
+    <div class="feat-item2"><span>✅</span> All Trainers Certified</div>
+    <div class="feat-item2"><span>💬</span> In-App Messaging</div>
+    <div class="feat-item2"><span>📊</span> Progress Tracking</div>
+    <div class="feat-item2"><span>🔒</span> Secure Payments</div>
+    <div class="feat-item2"><span>🌍</span> 50+ Cities</div>
+    <div class="feat-item2"><span>⚡</span> Instant Matching</div>
+    <div class="feat-item2"><span>🎯</span> Goal-Based Plans</div>
+    <div class="feat-item2"><span>🏆</span> Top 1% Trainers</div>
+    <div class="feat-item2"><span>✅</span> All Trainers Certified</div>
+    <div class="feat-item2"><span>💬</span> In-App Messaging</div>
+    <div class="feat-item2"><span>📊</span> Progress Tracking</div>
+    <div class="feat-item2"><span>🔒</span> Secure Payments</div>
+    <div class="feat-item2"><span>🌍</span> 50+ Cities</div>
+    <div class="feat-item2"><span>⚡</span> Instant Matching</div>
+    <div class="feat-item2"><span>🎯</span> Goal-Based Plans</div>
+    <div class="feat-item2"><span>🏆</span> Top 1% Trainers</div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section" id="reviews">
+  <div class="s-tag">Real Results</div>
+  <div class="s-title">WHAT OUR<br>CLIENTS SAY</div>
+  <div class="testi-grid">
+    <div class="testi-card featured">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"I'd tried 3 different trainers before FitPro and never stuck with it. The matching was scarily accurate — Arjun and I clicked on day one. Down 18kg in 5 months."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">👨</div>
+        <div>
+          <div class="testi-name">Rohan Desai</div>
+          <div class="testi-role">Software Engineer, Mumbai · Lost 18kg</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"As a working mom I needed flexible timings and someone who understood my limitations. Priya was literally perfect. Best investment I've made in myself."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">👩</div>
+        <div>
+          <div class="testi-name">Sunita Patil</div>
+          <div class="testi-role">Doctor, Thane · Running 10K now</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"Applied on a Monday, matched by Tuesday, first session Wednesday. The speed is unreal. Vikram had a detailed plan ready before we even met in person."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">👨‍🦱</div>
+        <div>
+          <div class="testi-name">Karan Iyer</div>
+          <div class="testi-role">Entrepreneur, Pune · Competing in MMA</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card featured">
+      <div class="testi-stars">★★★★★</div>
+      <div class="testi-text">"The progress dashboard is addictive. I screenshot it every week. Went from 28% body fat to 19% in 12 weeks. My trainer keeps me accountable like no one ever has."</div>
+      <div class="testi-author">
+        <div class="testi-avatar">👩‍🦰</div>
+        <div>
+          <div class="testi-name">Ananya Rao</div>
+          <div class="testi-role">Marketing Lead, Bengaluru · Body recomp</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR TRAINERS CTA -->
+<section class="trainer-cta" id="for-trainers">
+  <div class="s-tag" style="color:rgba(0,0,0,.5);">For Trainers</div>
+  <div class="s-title">READY TO FILL<br>YOUR CALENDAR?</div>
+  <p>Stop chasing clients on Instagram. FitPro sends you pre-qualified, goal-aligned clients every week. You focus on training — we handle the rest.</p>
+  <button class="btn-dark" onclick="openApply(null, true)">Apply as Trainer →</button>
+  <div class="cta-perks">
+    <span class="cta-perk">Zero upfront cost</span>
+    <span class="cta-perk">Keep 85% of earnings</span>
+    <span class="cta-perk">Avg 8 new clients/month</span>
+    <span class="cta-perk">Built-in scheduling & payments</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">FIT<span style="color:var(--accent)">PRO</span></div>
+      <p>India's professional platform for gym trainers and clients. Find your match, achieve your goals, and transform your life.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <a href="#">Find Trainers</a>
+      <a href="#">How It Works</a>
+      <a href="#">Pricing</a>
+      <a href="#">Become a Trainer</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Blog</a>
+      <a href="#">Careers</a>
+      <a href="#">Press</a>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 FitPro. All rights reserved. Made with 💪 in India.</p>
+    <div class="footer-socials">
+      <a class="social-btn" href="#">𝕏</a>
+      <a class="social-btn" href="#">in</a>
+      <a class="social-btn" href="#">📸</a>
+      <a class="social-btn" href="#">▶</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── AUTH MODAL ── -->
+<!-- REPLACED -->
+<div class="modal-overlay" id="authOverlay">
+  <div class="auth-modal">
+    <button class="modal-close" onclick="closeModal('authOverlay')">✕</button>
+    <div class="tab-switcher" id="authTabs">
+      <button class="tab-btn active" id="loginTab" onclick="switchTab('login')">Sign In</button>
+      <button class="tab-btn" id="signupTab" onclick="switchTab('signup')">Sign Up</button>
+    </div>
+
+    <!-- LOGIN -->
+    <div class="auth-form active" id="loginForm">
+      <div><div class="form-title">Welcome back 👋</div><div class="form-sub">Sign in to your FitPro account</div></div>
+      <div id="loginError" class="auth-error"></div>
+      <div class="field">
+        <label>Email Address</label>
+        <input type="email" id="loginEmail" placeholder="you@example.com" oninput="clearErr('loginError')">
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <div class="field-icon">
+          <input type="password" id="lpass" placeholder="••••••••" oninput="clearErr('loginError')">
+          <button class="eye-btn" onclick="togglePw('lpass',this)" type="button">👁</button>
+        </div>
+      </div>
+      <a href="#" class="forgot" onclick="forgotPassword(event)">Forgot password?</a>
+      <button class="submit-btn" id="loginBtn" onclick="handleLogin()">SIGN IN →</button>
+      <div class="divider">or</div>
+      <button class="google-btn" onclick="googleAuth('login')">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        Continue with Google
+      </button>
+    </div>
+
+    <!-- SIGNUP -->
+    <div class="auth-form" id="signupForm">
+      <div><div class="form-title">Join FitPro 💪</div><div class="form-sub">Create your account — it's free</div></div>
+      <div id="signupError" class="auth-error"></div>
+      <div class="field-row">
+        <div class="field"><label>First Name</label><input type="text" id="signupFirst" placeholder="Shreyansh" oninput="clearErr('signupError')"></div>
+        <div class="field"><label>Last Name</label><input type="text" id="signupLast" placeholder="Sharma" oninput="clearErr('signupError')"></div>
+      </div>
+      <div class="field"><label>Email Address</label><input type="email" id="signupEmail" placeholder="you@example.com" oninput="clearErr('signupError')"></div>
+      <div class="field">
+        <label>I am a...</label>
+        <select id="signupRole" oninput="clearErr('signupError')">
+          <option value="">Select role</option>
+          <option value="client">Client — looking for a trainer</option>
+          <option value="trainer">Trainer — looking for clients</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <div class="field-icon">
+          <input type="password" id="spass" placeholder="Min. 8 characters" oninput="clearErr('signupError')">
+          <button class="eye-btn" onclick="togglePw('spass',this)" type="button">👁</button>
+        </div>
+      </div>
+      <div class="field">
+        <label>Confirm Password</label>
+        <div class="field-icon">
+          <input type="password" id="spass2" placeholder="Re-enter password" oninput="clearErr('signupError')">
+          <button class="eye-btn" onclick="togglePw('spass2',this)" type="button">👁</button>
+        </div>
+      </div>
+      <label class="check-row"><input type="checkbox" id="termsCheck"> I agree to the <a href="#" style="color:var(--accent);margin-left:4px;">Terms & Privacy Policy</a></label>
+      <button class="submit-btn" id="signupBtn" onclick="handleSignup()">CREATE ACCOUNT →</button>
+      <div class="divider">or</div>
+      <button class="google-btn" onclick="googleAuth('signup')">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        Continue with Google
+      </button>
+      <p class="terms-txt">By signing up you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a></p>
+    </div>
+
+    <!-- SUCCESS STATE -->
+    <div class="auth-form" id="authSuccess" style="align-items:center;text-align:center;gap:16px;padding:8px 0;">
+      <div style="width:72px;height:72px;background:rgba(232,255,77,.12);border:1px solid rgba(232,255,77,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;margin:0 auto;">🎉</div>
+      <div class="form-title" id="authSuccessTitle" style="margin:0;">You're in!</div>
+      <div class="form-sub" id="authSuccessMsg">Welcome to FitPro. Let's find your perfect trainer.</div>
+      <button class="submit-btn" style="width:100%;margin-top:4px;" onclick="closeModal('authOverlay')">LET'S GO →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── APPLY MODAL ── -->
+<div class="modal-overlay" id="applyOverlay">
+  <div class="apply-modal">
+    <button class="modal-close" onclick="closeModal('applyOverlay')">✕</button>
+    <div id="applyFormWrap">
+      <div class="form-title" id="applyTitle">Apply Now</div>
+      <div class="form-sub" id="applySub" style="margin-bottom:24px;">Tell us about yourself and we'll connect you with the right fit.</div>
+      <div class="apply-form">
+        <div class="field-row">
+          <div class="field"><label>First Name</label><input type="text" placeholder="Your name"></div>
+          <div class="field"><label>Age</label><input type="number" placeholder="25"></div>
+        </div>
+        <div class="field"><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div class="field"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+        <div class="field">
+          <label>Fitness Goal</label>
+          <select><option>Weight Loss</option><option>Muscle Gain</option><option>Stamina & Endurance</option><option>Athletic Performance</option><option>Rehabilitation</option><option>General Fitness</option></select>
+        </div>
+        <div class="field">
+          <label>Experience Level</label>
+          <select><option>Beginner (0–6 months)</option><option>Intermediate (6m–2yrs)</option><option>Advanced (2+ years)</option></select>
+        </div>
+        <div class="field">
+          <label>Monthly Budget</label>
+          <select><option>₹2,000 – ₹5,000</option><option>₹5,000 – ₹10,000</option><option>₹10,000 – ₹20,000</option><option>₹20,000+</option></select>
+        </div>
+        <button class="submit-btn" onclick="submitApply()">SUBMIT APPLICATION →</button>
+      </div>
+    </div>
+    <div class="success-wrap" id="successWrap">
+      <div class="success-icon">🎉</div>
+      <h3>Application Sent!</h3>
+      <p>We've received your request. Your trainer will reach out within 24 hours. Get ready to transform.</p>
+      <button class="submit-btn" style="width:100%;margin-top:8px;" onclick="closeModal('applyOverlay')">BACK TO HOME</button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
